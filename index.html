@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input Data — SILAMA</title>
+  <meta name="description" content="Formulir input data layanan mahasiswa">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="logo">🎓 <span>SILAMA</span></a>
+      <input type="checkbox" id="navToggle" class="nav-toggle">
+      <label for="navToggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <nav class="nav-container">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="active">✏️ Input Data</a></li>
+          <li><a href="table.html">📊 Tabel Data</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="page-header">
+          <h2 class="page-title">📝 Input Data Layanan</h2>
+          <p class="section-desc">
+            Isi formulir di bawah ini untuk mencatat permohonan layanan. Semua field bertanda
+            <span class="req-mark">*</span> wajib diisi.
+          </p>
+        </div>
+
+        <div class="card">
+          <div id="alert" class="alert"></div>
+
+          <form id="dataForm" novalidate autocomplete="off">
+            <div class="form-grid">
+
+              <div class="form-group">
+                <label for="nama">Nama Mahasiswa <span class="required">*</span></label>
+                <input type="text" id="nama" name="nama" placeholder="Contoh: Uben Satriawan" maxlength="100">
+                <span id="err-nama" class="field-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="nim">NIM <span class="required">*</span></label>
+                <input type="text" id="nim" name="nim" placeholder="Contoh: 241121436" inputmode="numeric" maxlength="12">
+                <span id="hint-nim" class="field-hint">Angka, 8–12 digit</span>
+                <span id="err-nim" class="field-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="layanan">Jenis Layanan <span class="required">*</span></label>
+                <select id="layanan" name="layanan">
+                  <option value="" disabled selected>— Pilih jenis layanan —</option>
+                  <option value="Konsultasi Akademik">Konsultasi Akademik</option>
+                  <option value="Surat Keterangan">Surat Keterangan</option>
+                  <option value="Permohonan Cuti">Permohonan Cuti</option>
+                  <option value="Lainnya">Lainnya</option>
+                </select>
+                <span id="err-layanan" class="field-error"></span>
+              </div>
+
+              <div class="form-group span-2">
+                <label for="keterangan">Keterangan <span class="required">*</span></label>
+                <textarea id="keterangan" name="keterangan" placeholder="Jelaskan keperluan atau detail permohonan Anda secara singkat dan jelas..." maxlength="500"></textarea>
+                <span id="hint-keterangan" class="field-hint">Maksimal 500 karakter</span>
+                <span id="err-keterangan" class="field-error"></span>
+              </div>
+
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">💾 Simpan Data</button>
+              <button type="button" id="resetBtn" class="btn btn-outline">🔄 Reset Form</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>🎓 SILAMA</strong>
+        <p>Sistem Informasi Layanan Mahasiswa.</p>
+      </div>
+      <div class="footer-nav">
+        <ul>
+          <li><a href="index.html">Input Data</a></li>
+          <li><a href="table.html">Tabel Data</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 SILAMA — Dibuat Oleh Ruben Satriawan</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
