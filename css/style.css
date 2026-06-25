@@ -199,20 +199,6 @@ main {
     transform: translateY(-3px);
 }
 
-.btn-danger {
-    background-color: rgba(239, 68, 68, 0.05);
-    border: 1px solid rgba(239, 68, 68, 0.25);
-    color: #fca5a5;
-}
-
-.btn-danger:hover {
-    background-color: rgba(239, 68, 68, 0.15);
-    border-color: #ef4444;
-    color: #ffffff;
-    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.2);
-    transform: translateY(-2px);
-}
-
 .btn-sm {
     padding: 8px 18px;
     font-size: 0.85rem;
@@ -526,5 +512,3 @@ tbody tr:hover {
         width: 100%;
     }
 }
-
-
